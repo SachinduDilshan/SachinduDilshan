@@ -1,7 +1,7 @@
 <!-- Header -->
 <div align="center">
 
-#  Hey, I'm Sachindu Dilshan Abeyrathne!
+#  I'm Sachindu Dilshan Abeyrathne!
 
 ### Computer Science Graduate | Software Engineering | Business Analysis | AI/ML
 
