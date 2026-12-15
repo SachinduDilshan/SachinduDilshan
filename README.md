@@ -25,12 +25,12 @@ from the University of Bedfordshire, via SLIIT City University.
 My background combines software engineering, business analysis,
 and a strong interest in AI-driven solutions.
 
-- 🎓 BSc (Hons) Computer Science - First Class Honours
-- 💼 Completed a six-month Business Analyst internship at Webtezza
-- 💻 Interested in full-stack development and scalable software systems
-- 🤖 Exploring Artificial Intelligence, Machine Learning, and NLP
-- 📊 Interested in data engineering, analytics, and digital transformation
-- 🌱 Always learning, building, and improving
+- BSc (Hons) Computer Science - First Class Honours
+- Completed a six-month Business Analyst internship at Webtezza
+- Interested in full-stack development and scalable software systems
+- Exploring Artificial Intelligence, Machine Learning, and NLP
+- Interested in data engineering, analytics, and digital transformation
+- Always learning, building, and improving
 
 I enjoy understanding complex problems, translating requirements
 into practical solutions, and building software that creates value.
