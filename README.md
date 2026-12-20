@@ -140,7 +140,7 @@ I'm always open to connecting with developers, technology professionals, busines
 
 <div align="center">
 
-### "Build with purpose. Learn continuously. Improve every day."
+### "Build with purpose. Endless Learning. Improve every day."
 
 Thanks for visiting my profile! 😊
 
