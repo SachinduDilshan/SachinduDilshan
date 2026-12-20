@@ -19,7 +19,6 @@
 </a>
 
 <br/><br/>
-<br/><br/>
 
 `BUILD` &nbsp; `INNOVATE` &nbsp; `LEARN` &nbsp; `EVOLVE`
 
