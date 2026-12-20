@@ -35,7 +35,7 @@ I enjoy understanding complex problems, translating business requirements into t
 
 ---
 
-## 🛠️ Tech Stack & Tools
+##  Tech Stack & Tools
 
 ### 💻 Programming Languages
 
@@ -113,7 +113,7 @@ I enjoy understanding complex problems, translating business requirements into t
 
 ---
 
-## 🚀 What I'm Interested In
+##  What I'm Interested In
 
 - Software Engineering & Full-Stack Development
 - Backend Development & REST API Integration
