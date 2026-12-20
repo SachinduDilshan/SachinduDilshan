@@ -23,13 +23,13 @@ I'm a Computer Science graduate with **First Class Honours** from the University
 
 My background combines software engineering, business analysis, and a strong interest in AI-driven solutions.
 
-- 🎓 BSc (Hons) Computer Science – First Class Honours
-- 💼 Completed a six-month Business Analyst internship at Webtezza.
-- 💻 Interested in full-stack development and scalable software systems.
-- 🤖 Exploring Artificial Intelligence, Machine Learning, Deep Learning, and NLP.
-- 📊 Interested in data engineering, business intelligence, and analytics.
-- 🔍 Experienced in requirements engineering, documentation, and Agile methodologies.
-- 🚀 Exploring AI-assisted software development and modern development workflows.
+-  BSc (Hons) Computer Science – First Class Honours
+-  Completed a six-month Business Analyst internship at Webtezza.
+-  Interested in full-stack development and scalable software systems.
+-  Exploring Artificial Intelligence, Machine Learning, Deep Learning, and NLP.
+-  Interested in data engineering, business intelligence, and analytics.
+-  Experienced in requirements engineering, documentation, and Agile methodologies.
+-  Exploring AI-assisted software development and modern development workflows.
 
 I enjoy understanding complex problems, translating business requirements into technical solutions, and building software that creates real value.
 
