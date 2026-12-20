@@ -1,148 +1,204 @@
-<!-- Header -->
 <div align="center">
 
-# I'm Sachindu Dilshan Abeyrathne!
-
-### Computer Science Graduate | Software Engineering | Business Analysis | AI/ML
-
-Building technology that solves real-world problems.
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=Sachindu%20Dilshan&fontSize=55&fontColor=ffffff&stroke=6366f1&strokeWidth=2&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20%7C%20BUSINESS%20ANALYSIS%20%7C%20AI%2FML&descSize=14&descAlignY=75&color=0:0f172a,100:312e81" width="100%"/>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-SachinduDilshan-181717?style=for-the-badge&logo=github)](https://github.com/SachinduDilshan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-SachinduDilshan-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/sachindu-dilshan-abeyrathne)
-[![Instagram](https://img.shields.io/badge/Instagram-@dilshan_abeyrathne-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/dilshan_abeyrathne)
+<a href="https://github.com/SachinduDilshan">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Computer+Science+Graduate;Full-Stack+Software+Developer;Business+Analysis+Enthusiast;Exploring+AI%2FML+%26+Intelligent+Systems;Turning+Ideas+Into+Technology" alt="Typing SVG"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/SachinduDilshan"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://linkedin.com/in/sachindu-dilshan-abeyrathne"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="https://instagram.com/dilshan_abeyrathne"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
+<a href="mailto:sachindud498@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+
+<br/><br/>
+
+**BUILDING • LEARNING • INNOVATING**
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 01 / ABOUT ME
 
-I'm a Computer Science graduate with **First Class Honours** from the University of Bedfordshire, via SLIIT City University.
+I'm **Sachindu Dilshan Abeyrathne**, a Computer Science graduate with **First Class Honours** from the University of Bedfordshire, via SLIIT City University.
 
-My background combines software engineering, business analysis, and a strong interest in AI-driven solutions.
+I combine technical knowledge in software engineering with practical experience in business analysis, requirements engineering, and software development.
 
--  BSc (Hons) Computer Science – First Class Honours
--  Completed a six-month Business Analyst internship at Webtezza.
--  Interested in full-stack development and scalable software systems.
--  Exploring Artificial Intelligence, Machine Learning, Deep Learning, and NLP.
--  Interested in data engineering, business intelligence, and analytics.
--  Experienced in requirements engineering, documentation, and Agile methodologies.
--  Exploring AI-assisted software development and modern development workflows.
+My goal is to bridge the gap between business needs and technology through intelligent, scalable, and user-focused solutions.
 
-I enjoy understanding complex problems, translating business requirements into technical solutions, and building software that creates real value.
-
----
-
-##  Tech Stack & Tools
-
-###  Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-###  Web & Desktop Development
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=electron&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-###  Backend & API Development
-
-![REST API](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-
-###  AI, Machine Learning & Data
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-###  Databases
-
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-###  Development Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-###  Business Analysis, Design & Project Management
-
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Draw.io](https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagrams.net&logoColor=white)
+| | |
+|:---|:---|
+| **Education** | BSc (Hons) Computer Science – First Class Honours |
+| **Experience** | 6-month Business Analyst Internship at Webtezza |
+| **Primary Interests** | Software Engineering, Business Analysis & AI/ML |
+| **Development Focus** | Full-Stack Development & Backend Systems |
+| **Currently Exploring** | AI-assisted Development, Data Engineering & Digital Transformation |
 
 ---
 
-##  Business Analysis & Project Management
+## 02 / TECHNOLOGY ARSENAL
 
-- Requirements Gathering and Analysis
-- Business Requirements Documents (BRDs) & Functional Requirements Documents (FRDs)
+Technologies, frameworks, and tools I work with and continuously explore.
+
+### PROGRAMMING LANGUAGES
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,cs,cpp&theme=dark" />
+</p>
+
+### FRONTEND & APPLICATION DEVELOPMENT
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,electron&theme=dark" />
+</p>
+
+### BACKEND & API DEVELOPMENT
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,dotnet&theme=dark" />
+</p>
+
+### DATABASES & CLOUD
+
+<p>
+<img src="https://skillicons.dev/icons?i=firebase,mongodb,mysql,sqlite,vercel&theme=dark" />
+</p>
+
+### ARTIFICIAL INTELLIGENCE & DATA
+
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+</p>
+
+### DEVELOPMENT TOOLS & WORKFLOW
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,githubactions&theme=dark" />
+</p>
+
+### BUSINESS ANALYSIS & PROJECT MANAGEMENT
+
+<p>
+<img src="https://skillicons.dev/icons?i=figma&theme=dark" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+<img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white"/>
+<img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagrams.net&logoColor=white"/>
+</p>
+
+---
+
+## 03 / BUSINESS ANALYSIS & PROJECT MANAGEMENT
+
+Understanding the problem is just as important as building the solution.
+
+- Requirements Elicitation & Analysis
+- Business Requirements Documents (BRDs)
+- Functional Requirements Documents (FRDs)
 - User Stories, Use Cases & Acceptance Criteria
 - Business Process Modelling & Workflow Design
-- Agile / Scrum & Software Development Life Cycle (SDLC)
+- Agile / Scrum & SDLC
 - Stakeholder Communication & Client Collaboration
 - User Acceptance Testing (UAT)
 - UI/UX Prototyping & Wireframing
 - Project Tracking & Task Management
 
-**Tools:** Jira, Trello, Figma, Draw.io
+---
+
+## 04 / AREAS OF INTEREST
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**SOFTWARE ENGINEERING**
+
+Full-stack development, backend architecture, REST APIs, and scalable application development.
+
+</td>
+<td width="50%" valign="top">
+
+**ARTIFICIAL INTELLIGENCE**
+
+Machine learning, deep learning, NLP, and intelligent software solutions.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**BUSINESS ANALYSIS**
+
+Requirements engineering, business process improvement, and digital transformation.
+
+</td>
+<td width="50%" valign="top">
+
+**DATA & ANALYTICS**
+
+Data engineering, business intelligence, data-driven insights, and reporting.
+
+</td>
+</tr>
+</table>
 
 ---
 
-##  What I'm Interested In
-
-- Software Engineering & Full-Stack Development
-- Backend Development & REST API Integration
-- Artificial Intelligence & Machine Learning
-- Natural Language Processing & Deep Learning
-- Business Analysis & Digital Transformation
-- Data Engineering & Business Intelligence
-- AI-Assisted Software Development
-- Building practical, scalable, user-focused solutions
-
----
-
-## 🤝 Let's Connect
-
-I'm always open to connecting with developers, technology professionals, business analysts, and people working on interesting projects.
-
-📧 **Email:** sachindud498@gmail.com
-
-💻 **GitHub:** [@SachinduDilshan](https://github.com/SachinduDilshan)
-
-💼 **LinkedIn:** [Sachindu Dilshan Abeyrathne](https://linkedin.com/in/sachindu-dilshan-abeyrathne)
-
----
+## 05 / GITHUB STATISTICS
 
 <div align="center">
 
-### "Build with purpose. Endless Learning. Improve every day."
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SachinduDilshan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=818CF8&text_color=C9D1D9"/>
 
-Thanks for visiting my profile! 😊
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SachinduDilshan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&text_color=C9D1D9"/>
+
+<br/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=SachinduDilshan&theme=tokyonight&hide_border=true&background=0D1117&ring=818CF8&fire=818CF8&currStreakLabel=818CF8"/>
+
+</div>
+
+---
+
+## 06 / LET'S CONNECT
+
+I'm always interested in connecting with developers, technology professionals, business analysts, and people building meaningful products.
+
+Whether it's software engineering, AI, business transformation, or an interesting collaboration, feel free to reach out.
+
+<div align="center">
+
+<a href="mailto:sachindud498@gmail.com">
+<img src="https://img.shields.io/badge/GET_IN_TOUCH-818CF8?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**GitHub:** [SachinduDilshan](https://github.com/SachinduDilshan)
+
+**LinkedIn:** [Sachindu Dilshan Abeyrathne](https://linkedin.com/in/sachindu-dilshan-abeyrathne)
+
+<br/>
+
+---
+
+### BUILD WITH PURPOSE. LEARN CONTINUOUSLY. IMPROVE EVERY DAY.
+
+*Thanks for exploring my corner of GitHub.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,100:0f172a&height=100&section=footer" width="100%"/>
 
 </div>
