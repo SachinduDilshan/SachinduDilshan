@@ -19,9 +19,6 @@
 </a>
 
 <br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=SachinduDilshan&label=PROFILE%20VIEWS&color=6366F1&style=flat-square" />
-
 <br/><br/>
 
 `BUILD` &nbsp; `INNOVATE` &nbsp; `LEARN` &nbsp; `EVOLVE`
