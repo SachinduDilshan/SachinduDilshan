@@ -1,25 +1,33 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&text=SACHINDU%20DILSHAN%20ABEYRATHNE&fontSize=48&fontColor=E2E8F0&fontAlignY=43&desc=SOFTWARE%20ENGINEERING%20%7C%20BUSINESS%20ANALYSIS%20%7C%20ARTIFICIAL%20INTELLIGENCE&descSize=12&descAlignY=60&descColor=A5B4FC&color=0:020617,40:172554,100:312E81&stroke=818CF8&strokeWidth=1&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=270&text=SACHINDU%20DILSHAN&fontSize=48&fontColor=E2E8F0&fontAlignY=43&desc=SOFTWARE%20ENGINEERING%20%7C%20BUSINESS%20ANALYSIS%20%7C%20ARTIFICIAL%20INTELLIGENCE&descSize=12&descAlignY=60&descColor=67E8F9&color=0:0B1120,35:172554,70:312E81,100:581C87&stroke=818CF8&strokeWidth=1&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=A5B4FC&center=true&vCenter=true&width=700&lines=Computer+Science+Graduate+%7C+First+Class+Honours;Software+Developer+%26+Problem+Solver;Business+Analysis+%26+Digital+Transformation;Exploring+AI%2C+Machine+Learning+%26+Data;Turning+Complex+Problems+Into+Practical+Solutions"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=750&lines=Computer+Science+Graduate+%7C+First+Class+Honours;Software+Developer+%26+Problem+Solver;Business+Analysis+%26+Digital+Transformation;Exploring+AI%2C+Machine+Learning+%26+Data;Turning+Complex+Problems+Into+Practical+Solutions"/>
 
 <br/><br/>
 
 <a href="https://github.com/SachinduDilshan">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-111827?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://linkedin.com/in/sachindu-dilshan-abeyrathne">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:sachindud498@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-4338CA?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact%20Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<br/><br/><br/>
+<a href="https://instagram.com/dilshan_abeyrathne">
+<img src="https://img.shields.io/badge/Instagram-Follow%20Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
 
-`BUILD` &nbsp; `INNOVATE` &nbsp; `LEARN` &nbsp; `EVOLVE`
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=SachinduDilshan&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge"/>
+
+<br/><br/>
+
+`< BUILD />` &nbsp; `INNOVATE` &nbsp; `LEARN` &nbsp; `EVOLVE`
 
 </div>
 
@@ -29,11 +37,11 @@
 
 <div align="center">
 
-# ABOUT ME
+## <img src="https://img.shields.io/badge/01-ABOUT%20ME-6366F1?style=for-the-badge"/> 
 
 ### Turning ideas into meaningful technology.
 
-<br/>
+</div>
 
 I'm **Sachindu Dilshan Abeyrathne**, a Computer Science graduate with **First Class Honours** from the University of Bedfordshire, via SLIIT City University.
 
@@ -41,59 +49,87 @@ My background combines software engineering, business analysis, and emerging tec
 
 <br/>
 
-<img src="https://img.shields.io/badge/EDUCATION-First%20Class%20Honours-6366F1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/EXPERIENCE-Business%20Analysis-312E81?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DEVELOPMENT-Web%20%26%20Desktop-1D4ED8?style=for-the-badge"/>
+<div align="center">
+
+<img src="https://img.shields.io/badge/EDUCATION-First%20Class%20Honours-6366F1?style=for-the-badge&labelColor=172554"/>
+<img src="https://img.shields.io/badge/EXPERIENCE-Business%20Analysis-8B5CF6?style=for-the-badge&labelColor=312E81"/>
+<img src="https://img.shields.io/badge/DEVELOPMENT-Web%20%26%20Desktop-06B6D4?style=for-the-badge&labelColor=164E63"/>
 
 </div>
 
 <br/>
 
-<table width="100%">
+<table width="100%" border="0" cellpadding="12">
 <tr>
-<td width="25%" valign="top">
+<td width="25%" valign="top" bgcolor="#111827">
 
-**EDUCATION**
+<h3 align="center">
+<font color="#818CF8">EDUCATION</font>
+</h3>
 
 BSc (Hons) Computer Science
 
 University of Bedfordshire
 
-`First Class Honours`
+<br/>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/FIRST%20CLASS-HONOURS-6366F1?style=flat-square"/>
+
+</div>
 
 </td>
 
-<td width="25%" valign="top">
+<td width="25%" valign="top" bgcolor="#17152B">
 
-**PROFESSIONAL BACKGROUND**
+<h3 align="center">
+<font color="#A78BFA">EXPERIENCE</font>
+</h3>
 
 Business Analyst Internship
 
+<br/>
+
 Freelance Software Development
 
-`Web & Desktop Applications`
+<br/>
+
+<img src="https://img.shields.io/badge/WEB%20%26%20DESKTOP-8B5CF6?style=flat-square"/>
 
 </td>
 
-<td width="25%" valign="top">
+<td width="25%" valign="top" bgcolor="#10212A">
 
-**TECHNICAL EXPERTISE**
+<h3 align="center">
+<font color="#22D3EE">EXPERTISE</font>
+</h3>
 
 Full-Stack Development
 
+<br/>
+
 Backend & API Development
+
+<br/>
 
 Database-driven Applications
 
 </td>
 
-<td width="25%" valign="top">
+<td width="25%" valign="top" bgcolor="#172033">
 
-**AREAS OF INTEREST**
+<h3 align="center">
+<font color="#67E8F9">INTERESTS</font>
+</h3>
 
 Artificial Intelligence & ML
 
+<br/>
+
 Data Engineering & Analytics
+
+<br/>
 
 Digital Transformation
 
@@ -102,8 +138,6 @@ Digital Transformation
 </table>
 
 <div align="center">
-
-<br/>
 
 *Bringing business understanding and technical execution together.*
 
@@ -115,21 +149,29 @@ Digital Transformation
 
 <div align="center">
 
-# PROFESSIONAL EXPERIENCE
+## <img src="https://img.shields.io/badge/02-PROFESSIONAL%20EXPERIENCE-8B5CF6?style=for-the-badge"/>
 
-*From understanding business requirements to building software solutions.*
+*Professional experience, practical development, and turning ideas into working solutions.*
 
 </div>
 
 <br/>
 
-### 01 BUSINESS ANALYST INTERN
+<table width="100%" border="0" cellpadding="12">
+<tr>
+<td bgcolor="#17152B">
+
+<img src="https://img.shields.io/badge/01-BUSINESS%20ANALYSIS-8B5CF6?style=for-the-badge"/>
+
+### BUSINESS ANALYST INTERN
 
 **Webtezza (Pvt) Ltd.**
 
-`BUSINESS ANALYSIS` &nbsp; `REQUIREMENTS ENGINEERING` &nbsp; `AGILE`
+<img src="https://img.shields.io/badge/REQUIREMENTS%20ENGINEERING-6366F1?style=flat-square"/>
+<img src="https://img.shields.io/badge/AGILE-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/SDLC-06B6D4?style=flat-square"/>
 
-Completed a six-month internship working alongside software development teams, contributing to business analysis activities and project documentation.
+Completed a six-month internship contributing to business analysis activities and software project documentation.
 
 **Key Responsibilities**
 
@@ -143,17 +185,27 @@ Completed a six-month internship working alongside software development teams, c
 
 `Jira` `Trello` `Figma` `Draw.io` `Microsoft Office`
 
-<br/>
+</td>
+</tr>
 
----
+<tr>
+<td height="12"></td>
+</tr>
 
-### 02 FREELANCE SOFTWARE DEVELOPER
+<tr>
+<td bgcolor="#10212A">
+
+<img src="https://img.shields.io/badge/02-FREELANCE%20DEVELOPMENT-06B6D4?style=for-the-badge"/>
+
+### FREELANCE SOFTWARE DEVELOPER
 
 **Independent Software Development**
 
-`WEB DEVELOPMENT` &nbsp; `DESKTOP APPLICATIONS` &nbsp; `FULL-STACK DEVELOPMENT`
+<img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-06B6D4?style=flat-square"/>
+<img src="https://img.shields.io/badge/DESKTOP%20APPLICATIONS-0E7490?style=flat-square"/>
+<img src="https://img.shields.io/badge/FULL--STACK-6366F1?style=flat-square"/>
 
-Working on freelance software development projects, designing and implementing practical applications based on business and operational requirements.
+Working on freelance software development projects, designing and developing practical applications based on business and operational requirements.
 
 **Development Focus**
 
@@ -161,33 +213,66 @@ Working on freelance software development projects, designing and implementing p
 - Building desktop applications using Electron.js.
 - Developing backend functionality and REST API integrations.
 - Implementing database-driven business applications.
-- Developing operational systems covering inventory, invoicing, and reporting.
+- Developing business solutions covering inventory, invoicing, and reporting.
 - Managing development, testing, deployment, and continuous improvements.
 
-**Selected Projects**
+<br/>
 
-<table border="0" width="100%">
+### SELECTED DEVELOPMENT PROJECTS
+
+<table width="100%" border="0" cellpadding="12">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#172554">
 
-**TYREPRO**
+<div align="center">
 
-Web-based tyre dealership management system.
+<img src="https://img.shields.io/badge/WEB%20APPLICATION-2563EB?style=for-the-badge"/>
 
-`Next.js` `TypeScript` `Firebase`
+### TYREPRO
 
-Inventory management, invoicing, stock transfers, and operational workflows.
+</div>
+
+Web-based tyre dealership management and inventory system.
+
+**Technology Stack**
+
+`Next.js` `TypeScript` `Firebase` `Tailwind CSS`
+
+**Key Features**
+
+- Inventory and warehouse management.
+- Invoicing and order management.
+- Stock transfers and adjustments.
+- Operational workflows and reporting.
 
 </td>
-<td width="50%" valign="top">
 
-**SATHTHAR FEEDS POS**
+<td width="50%" valign="top" bgcolor="#312E81">
 
-Desktop-based point-of-sale application.
+<div align="center">
 
-`Electron.js` `JavaScript` `SQLite`
+<img src="https://img.shields.io/badge/DESKTOP%20APPLICATION-8B5CF6?style=for-the-badge"/>
 
-Offline invoicing and desktop business operations.
+### SATHthAR FEEDS POS
+
+</div>
+
+Desktop-based point-of-sale and invoicing application.
+
+**Technology Stack**
+
+`Electron.js` `JavaScript` `Local Database`
+
+**Key Features**
+
+- Desktop-based POS functionality.
+- Tax invoice generation.
+- Offline-first application workflow.
+- Local business data management.
+
+</td>
+</tr>
+</table>
 
 </td>
 </tr>
@@ -205,65 +290,76 @@ Offline invoicing and desktop business operations.
 
 ---
 
-## TECHNOLOGY ECOSYSTEM
-
 <div align="center">
+
+## <img src="https://img.shields.io/badge/03-TECHNOLOGY%20ECOSYSTEM-6366F1?style=for-the-badge"/>
 
 *Technologies and tools I use, explore, and continuously improve my skills in.*
 
-<br/><br/>
+</div>
 
-###  PROGRAMMING LANGUAGES
+<br/>
+
+<div align="center">
+
+### PROGRAMMING LANGUAGES
 
 <img src="https://skillicons.dev/icons?i=python,js,ts,java,cs,cpp&theme=dark&perline=6"/>
 
 <br/><br/>
 
-###  FRONTEND & APPLICATION DEVELOPMENT
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+
+<br/><br/>
+
+### FRONTEND & APPLICATION DEVELOPMENT
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,electron&theme=dark&perline=6"/>
 
 <br/><br/>
 
-###  BACKEND & API DEVELOPMENT
+### BACKEND & API DEVELOPMENT
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,dotnet&theme=dark&perline=6"/>
 
 <br/><br/>
 
-###  DATABASES & CLOUD PLATFORMS
+### DATABASES & CLOUD PLATFORMS
 
 <img src="https://skillicons.dev/icons?i=firebase,mongodb,mysql,sqlite,vercel&theme=dark&perline=6"/>
 
 <br/><br/>
 
-###  ARTIFICIAL INTELLIGENCE & DATA SCIENCE
+### ARTIFICIAL INTELLIGENCE & DATA SCIENCE
 
 <img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark&perline=6"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/POWER%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 
 <br/><br/>
 
-###  DEVELOPMENT TOOLS & WORKFLOW
+### DEVELOPMENT TOOLS & WORKFLOW
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,githubactions&theme=dark&perline=6"/>
 
 <br/><br/>
 
-###  BUSINESS ANALYSIS & PROJECT MANAGEMENT
+### BUSINESS ANALYSIS & PROJECT MANAGEMENT
 
 <img src="https://skillicons.dev/icons?i=figma&theme=dark"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-<img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white"/>
-<img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagrams.net&logoColor=white"/>
+<img src="https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+<img src="https://img.shields.io/badge/TRELLO-026AA7?style=for-the-badge&logo=trello&logoColor=white"/>
+<img src="https://img.shields.io/badge/DRAW.IO-F08705?style=for-the-badge&logo=diagrams.net&logoColor=white"/>
 
 </div>
 
@@ -271,21 +367,21 @@ Offline invoicing and desktop business operations.
 
 ---
 
-## BUSINESS ANALYSIS & PROJECT MANAGEMENT
-
 <div align="center">
+
+## <img src="https://img.shields.io/badge/04-BUSINESS%20ANALYSIS-8B5CF6?style=for-the-badge"/>
 
 *Bridging business needs, technical requirements, and software delivery.*
 
 </div>
 
-<br/>
-
-<table border="0" width="100%" cellpadding="12">
+<table width="100%" border="0" cellpadding="14">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#17152B">
 
-### REQUIREMENTS ENGINEERING
+<h3 align="center">
+<font color="#A78BFA">REQUIREMENTS ENGINEERING</font>
+</h3>
 
 Gathering, analysing, and translating business needs into actionable requirements.
 
@@ -296,24 +392,30 @@ Gathering, analysing, and translating business needs into actionable requirement
 - Functional Specifications
 
 </td>
-<td width="50%" valign="top">
 
-### PROJECT MANAGEMENT
+<td width="50%" valign="top" bgcolor="#10212A">
+
+<h3 align="center">
+<font color="#22D3EE">PROJECT MANAGEMENT</font>
+</h3>
 
 Supporting structured project delivery and cross-functional collaboration.
 
 - Agile / Scrum
-- SDLC
+- Software Development Life Cycle
 - Stakeholder Management
 - Project Tracking
 - Task Management
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
 
-### QUALITY & VALIDATION
+<tr>
+<td width="50%" valign="top" bgcolor="#172033">
+
+<h3 align="center">
+<font color="#818CF8">QUALITY & VALIDATION</font>
+</h3>
 
 Ensuring solutions meet documented requirements and business expectations.
 
@@ -324,9 +426,12 @@ Ensuring solutions meet documented requirements and business expectations.
 - QA Collaboration
 
 </td>
-<td width="50%" valign="top">
 
-### DESIGN & MODELLING
+<td width="50%" valign="top" bgcolor="#211A35">
+
+<h3 align="center">
+<font color="#C4B5FD">DESIGN & MODELLING</font>
+</h3>
 
 Visualising requirements, interfaces, and business processes.
 
@@ -344,44 +449,61 @@ Visualising requirements, interfaces, and business processes.
 
 ---
 
-## SELECTED AREAS OF INTEREST
-
 <div align="center">
+
+## <img src="https://img.shields.io/badge/05-AREAS%20OF%20INTEREST-06B6D4?style=for-the-badge"/>
 
 *Technology, innovation, and continuous exploration.*
 
-<br/>
-
 </div>
 
-<table border="0" width="100%" cellpadding="14">
+<table width="100%" border="0" cellpadding="14">
 <tr>
-<td width="50%" valign="top" align="center">
+<td width="50%" valign="top" bgcolor="#172554">
 
-### SOFTWARE ENGINEERING
+<div align="center">
+
+### <font color="#60A5FA">SOFTWARE ENGINEERING</font>
+
+</div>
 
 Modern web development, backend architecture, REST APIs, and scalable applications.
 
 </td>
-<td width="50%" valign="top" align="center">
 
-### ARTIFICIAL INTELLIGENCE
+<td width="50%" valign="top" bgcolor="#312E81">
+
+<div align="center">
+
+### <font color="#C4B5FD">ARTIFICIAL INTELLIGENCE</font>
+
+</div>
 
 Machine learning, deep learning, NLP, and intelligent applications.
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top" align="center">
 
-### BUSINESS & TECHNOLOGY
+<tr>
+<td width="50%" valign="top" bgcolor="#164E63">
+
+<div align="center">
+
+### <font color="#67E8F9">BUSINESS & TECHNOLOGY</font>
+
+</div>
 
 Business analysis, process optimisation, and digital transformation.
 
 </td>
-<td width="50%" valign="top" align="center">
 
-### DATA & ANALYTICS
+<td width="50%" valign="top" bgcolor="#134E4A">
+
+<div align="center">
+
+### <font color="#5EEAD4">DATA & ANALYTICS</font>
+
+</div>
 
 Data engineering, business intelligence, and data-driven solutions.
 
@@ -393,25 +515,25 @@ Data engineering, business intelligence, and data-driven solutions.
 
 ---
 
-## GITHUB ANALYTICS
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SachinduDilshan&show_icons=true&hide_border=true&bg_color=0B1120&title_color=A5B4FC&icon_color=818CF8&text_color=CBD5E1&ring_color=818CF8&include_all_commits=true"/>
+## <img src="https://img.shields.io/badge/06-GITHUB%20ANALYTICS-6366F1?style=for-the-badge"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SachinduDilshan&layout=compact&hide_border=true&bg_color=0B1120&title_color=A5B4FC&text_color=CBD5E1&langs_count=8"/>
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SachinduDilshan&show_icons=true&hide_border=true&bg_color=0B1120&title_color=A78BFA&icon_color=22D3EE&text_color=CBD5E1&ring_color=818CF8&include_all_commits=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SachinduDilshan&layout=compact&hide_border=true&bg_color=0B1120&title_color=A78BFA&text_color=CBD5E1&langs_count=8"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=SachinduDilshan&theme=transparent&hide_border=true&background=0B1120&ring=818CF8&fire=A5B4FC&currStreakLabel=A5B4FC&sideLabels=94A3B8&dates=64748B&currStreakNum=E2E8F0&sideNums=E2E8F0"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=SachinduDilshan&theme=transparent&hide_border=true&background=0B1120&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=94A3B8&dates=64748B&currStreakNum=E2E8F0&sideNums=E2E8F0"/>
 
 <br/><br/>
-
-<div align="center">
 
 ### CONTRIBUTION ACTIVITY
 
-<img width="95%" src="https://gitshine.com/graph?username=SachinduDilshan&bg_color=0B1120&color=A5B4FC&line=6366F1&point=E2E8F0&area=true&hide_border=true&custom_title=My%20Contribution%20Journey"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SachinduDilshan&bg_color=0B1120&color=A78BFA&line=22D3EE&point=E2E8F0&area=true&hide_border=true&custom_title=My%20Contribution%20Journey"/>
 
 </div>
 
@@ -419,9 +541,11 @@ Data engineering, business intelligence, and data-driven solutions.
 
 ---
 
-## LET'S BUILD SOMETHING MEANINGFUL
-
 <div align="center">
+
+## <img src="https://img.shields.io/badge/07-LET'S%20CONNECT-8B5CF6?style=for-the-badge"/>
+
+### Let's build something meaningful.
 
 I'm always open to connecting with developers, business analysts, technology enthusiasts, and professionals who enjoy building innovative solutions.
 
@@ -430,7 +554,7 @@ Whether it's software engineering, artificial intelligence, business transformat
 <br/>
 
 <a href="mailto:sachindud498@gmail.com">
-<img src="https://img.shields.io/badge/START_A_CONVERSATION-6366F1?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/START%20A%20CONVERSATION-6366F1?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -442,16 +566,15 @@ Whether it's software engineering, artificial intelligence, business transformat
 <a href="https://instagram.com/dilshan_abeyrathne">INSTAGRAM</a>
 
 <br/><br/>
-<img src="https://komarev.com/ghpvc/?username=SachinduDilshan&label=PROFILE%20VIEWS&color=6366F1&style=flat-square"/>
-<br/><br/>
+
 ---
 
-### "Build with purpose. Learn continuously. Improve every day."
+### <font color="#A78BFA">"Build with purpose. Learn continuously. Improve every day."</font>
 
 **Thanks for visiting my profile.**
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:312E81,50:172554,100:020617"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:581C87,40:312E81,75:172554,100:0B1120"/>
 
 </div>
