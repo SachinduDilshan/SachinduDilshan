@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=A5B4FC&center=true&vCenter=true&width=700&lines=Computer+Science+Graduate+%7C+First+Class+Honours;Software+Developer+%26+Problem+Solver;Business+Analysis+%26+Digital+Transformation;Exploring+AI%2C+Machine+Learning+%26+Data;Turning+Complex+Problems+Into+Practical+Solutions"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/SachinduDilshan">
 <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-111827?style=for-the-badge&logo=github&logoColor=white"/>
