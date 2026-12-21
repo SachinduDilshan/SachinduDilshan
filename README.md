@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&text=SACHINDU%20DILSHAN&fontSize=48&fontColor=E2E8F0&fontAlignY=43&desc=SOFTWARE%20ENGINEERING%20%7C%20BUSINESS%20ANALYSIS%20%7C%20ARTIFICIAL%20INTELLIGENCE&descSize=12&descAlignY=60&descColor=A5B4FC&color=0:020617,40:172554,100:312E81&stroke=818CF8&strokeWidth=1&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&text=SACHINDU%20DILSHAN%20ABEYRATHNE&fontSize=48&fontColor=E2E8F0&fontAlignY=43&desc=SOFTWARE%20ENGINEERING%20%7C%20BUSINESS%20ANALYSIS%20%7C%20ARTIFICIAL%20INTELLIGENCE&descSize=12&descAlignY=60&descColor=A5B4FC&color=0:020617,40:172554,100:312E81&stroke=818CF8&strokeWidth=1&animation=fadeIn"/>
 
 <br/>
 
@@ -54,9 +54,9 @@ My background combines software engineering, business analysis, and emerging tec
 
 <br/>
 
-<table border="0" width="100%">
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 
 **EDUCATION**
 
@@ -67,7 +67,8 @@ University of Bedfordshire
 `First Class Honours`
 
 </td>
-<td width="50%" valign="top">
+
+<td width="25%" valign="top">
 
 **PROFESSIONAL BACKGROUND**
 
@@ -78,9 +79,8 @@ Freelance Software Development
 `Web & Desktop Applications`
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+
+<td width="25%" valign="top">
 
 **TECHNICAL EXPERTISE**
 
@@ -91,7 +91,8 @@ Backend & API Development
 Database-driven Applications
 
 </td>
-<td width="50%" valign="top">
+
+<td width="25%" valign="top">
 
 **AREAS OF INTEREST**
 
