@@ -181,7 +181,7 @@ Inventory management, invoicing, stock transfers, and operational workflows.
 </td>
 <td width="50%" valign="top">
 
-**SATHthAR FEEDS POS**
+**SATHTHAR FEEDS POS**
 
 Desktop-based point-of-sale application.
 
