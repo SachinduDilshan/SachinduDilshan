@@ -28,69 +28,93 @@
 
 ---
 
+---
+
 <div align="center">
 
-## WHO AM I?
+# ABOUT ME
 
-**A Computer Science Graduate. A Developer. A Problem Solver.**
+### Turning ideas into meaningful technology.
 
 <br/>
 
 I'm **Sachindu Dilshan Abeyrathne**, a Computer Science graduate with **First Class Honours** from the University of Bedfordshire, via SLIIT City University.
 
-I bring together software engineering, business analysis, and emerging technologies to understand real-world challenges and develop meaningful technical solutions.
-
-My experience spans professional business analysis, freelance software development, web and desktop application development, and AI/ML exploration.
+My background combines software engineering, business analysis, and emerging technologies. I enjoy understanding complex business challenges, translating requirements into technical solutions, and developing applications that deliver real-world value.
 
 <br/>
+
+<img src="[https://img.shields.io/badge/EDUCATION-First%20Class%20Honours-6366F1?style=for-the-badge](https://img.shields.io/badge/EDUCATION-First%20Class%20Honours-6366F1?style=for-the-badge)"/>
+<img src="[https://img.shields.io/badge/EXPERIENCE-Business%20Analysis-312E81?style=for-the-badge](https://img.shields.io/badge/EXPERIENCE-Business%20Analysis-312E81?style=for-the-badge)"/>
+<img src="[https://img.shields.io/badge/DEVELOPMENT-Web%20%26%20Desktop-1D4ED8?style=for-the-badge](https://img.shields.io/badge/DEVELOPMENT-Web%20%26%20Desktop-1D4ED8?style=for-the-badge)"/>
 
 </div>
 
-<h3 align="center">AT A GLANCE</h3>
-
 <br/>
 
-**01 &nbsp; EDUCATION**
+<table border="0" width="100%">
+<tr>
+<td width="50%" valign="top">
+
+**EDUCATION**
 
 BSc (Hons) Computer Science
 
-`First Class Honours` &nbsp; · &nbsp; University of Bedfordshire
+University of Bedfordshire
 
-<br/>
+`First Class Honours`
 
-**02 &nbsp; PROFESSIONAL EXPERIENCE**
+</td><td width="50%" valign="top">
 
-Business Analyst Internship &nbsp; · &nbsp; Webtezza
+**PROFESSIONAL BACKGROUND**
 
-Freelance Software Development &nbsp; · &nbsp; Web & Desktop Applications
+Business Analyst Internship
 
-<br/>
+Freelance Software Development
 
-**03 &nbsp; TECHNICAL FOCUS**
+`Web & Desktop Applications`
 
-Full-Stack Development &nbsp; · &nbsp; Backend Engineering
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-REST APIs &nbsp; · &nbsp; Application Development
+**TECHNICAL EXPERTISE**
 
-<br/>
+Full-Stack Development
 
-**04 &nbsp; AREAS OF EXPLORATION**
+Backend & API Development
 
-Artificial Intelligence &nbsp; · &nbsp; Machine Learning
+Database-driven Applications
 
-Data Engineering &nbsp; · &nbsp; Business Intelligence
+</td> <td width="50%" valign="top">
 
-<br/>
+**AREAS OF INTEREST**
+
+Artificial Intelligence & ML
+
+Data Engineering & Analytics
+
+Digital Transformation
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-*Bridging business requirements and technology through practical software solutions.*
+<br/>
+
+*Bringing business understanding and technical execution together.*
 
 </div>
 
+---
+
+
+
 <br/>
 
----
 ---
 
 ## PROFESSIONAL EXPERIENCE
