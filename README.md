@@ -267,46 +267,50 @@ Offline invoicing and desktop business operations.
 <br/>
 
 ---
+---
 
 ## BUSINESS ANALYSIS & PROJECT MANAGEMENT
 
-<div align="center">
+\<div align="center">
 
-*Connecting business requirements with technical implementation.*
+*Bridging business needs, technical requirements, and software delivery.*
 
-</div>
+\</div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<br/>
+
+\<table border="0" width="100%" cellpadding="12">
+\<tr>
+\<td width="50%" valign="top">
 
 ### REQUIREMENTS ENGINEERING
 
+Gathering, analysing, and translating business needs into actionable requirements.
+
 - Requirements Elicitation
-- Requirements Analysis
 - BRDs & FRDs
 - User Stories & Use Cases
 - Acceptance Criteria
 - Functional Specifications
 
-</td>
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
-### PROJECT & PROCESS MANAGEMENT
+### PROJECT MANAGEMENT
 
-- Agile / Scrum Methodologies
-- Software Development Life Cycle
+Supporting structured project delivery and cross-functional collaboration.
+
+- Agile / Scrum
+- SDLC
 - Stakeholder Management
-- Business Process Modelling
-- Workflow Design
-- Project & Task Tracking
+- Project Tracking
+- Task Management
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
 ### QUALITY & VALIDATION
+
+Ensuring solutions meet documented requirements and business expectations.
 
 - User Acceptance Testing
 - Test Scenario Preparation
@@ -314,20 +318,23 @@ Offline invoicing and desktop business operations.
 - Functional Verification
 - QA Collaboration
 
-</td>
-<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
-### DESIGN & COLLABORATION
+### DESIGN & MODELLING
+
+Visualising requirements, interfaces, and business processes.
 
 - UI/UX Prototyping
 - Wireframing
 - Process Flow Diagrams
-- Client Communication
-- Cross-functional Collaboration
+- Business Process Modelling
+- Workflow Design
 
-</td>
-</tr>
-</table>
+\</td> \</tr> \</table>
+
+---
+
+
 
 <br/>
 
