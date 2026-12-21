@@ -23,8 +23,6 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=SachinduDilshan&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge"/>
-
 <br/><br/>
 
 `< BUILD />` &nbsp; `INNOVATE` &nbsp; `LEARN` &nbsp; `EVOLVE`
@@ -253,7 +251,7 @@ Web-based tyre dealership management and inventory system.
 
 <img src="https://img.shields.io/badge/DESKTOP%20APPLICATION-8B5CF6?style=for-the-badge"/>
 
-### SATHthAR FEEDS POS
+### SATHTHAR FEEDS POS
 
 </div>
 
@@ -531,9 +529,11 @@ Data engineering, business intelligence, and data-driven solutions.
 
 <br/><br/>
 
+<div align="center">
+
 ### CONTRIBUTION ACTIVITY
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SachinduDilshan&bg_color=0B1120&color=A78BFA&line=22D3EE&point=E2E8F0&area=true&hide_border=true&custom_title=My%20Contribution%20Journey"/>
+<img width="95%" src="https://gitshine.com/graph?username=SachinduDilshan&bg_color=0B1120&color=A5B4FC&line=6366F1&point=E2E8F0&area=true&hide_border=true&custom_title=My%20Contribution%20Journey"/>
 
 </div>
 
@@ -566,7 +566,7 @@ Whether it's software engineering, artificial intelligence, business transformat
 <a href="https://instagram.com/dilshan_abeyrathne">INSTAGRAM</a>
 
 <br/><br/>
-
+<img src="https://komarev.com/ghpvc/?username=SachinduDilshan&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge"/>
 ---
 
 ### <font color="#A78BFA">"Build with purpose. Learn continuously. Improve every day."</font>
