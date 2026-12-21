@@ -34,64 +34,122 @@
 
 **A Computer Science Graduate. A Developer. A Problem Solver.**
 
-</div>
+<br/>
 
 I'm **Sachindu Dilshan Abeyrathne**, a Computer Science graduate with **First Class Honours** from the University of Bedfordshire, via SLIIT City University.
 
 I bring together software engineering, business analysis, and emerging technologies to understand real-world challenges and develop meaningful technical solutions.
 
-My experience spans software development, business requirements engineering, project collaboration, and AI/ML exploration.
+My experience spans professional business analysis, freelance software development, web and desktop application development, and AI/ML exploration.
 
-<table>
-<tr>
-<td align="center" width="25%">
+<br/>
 
-**01**
+</div>
 
-**EDUCATION**
+<h3 align="center">AT A GLANCE</h3>
+
+<br/>
+
+**01 &nbsp; EDUCATION**
 
 BSc (Hons) Computer Science
 
-First Class Honours
-
-</td>
-<td align="center" width="25%">
-
-**02**
-
-**EXPERIENCE**
-
-6-Month Internship
-
-Business Analyst
-
-</td>
-<td align="center" width="25%">
-
-**03**
-
-**DEVELOPMENT**
-
-Full-Stack
-
-Software Engineering
-
-</td>
-<td align="center" width="25%">
-
-**04**
-
-**EXPLORATION**
-
-AI / ML
-
-Data & Analytics
-
-</td>
-</tr>
-</table>
+`First Class Honours` &nbsp; · &nbsp; University of Bedfordshire
 
 <br/>
+
+**02 &nbsp; PROFESSIONAL EXPERIENCE**
+
+Business Analyst Internship &nbsp; · &nbsp; Webtezza
+
+Freelance Software Development &nbsp; · &nbsp; Web & Desktop Applications
+
+<br/>
+
+**03 &nbsp; TECHNICAL FOCUS**
+
+Full-Stack Development &nbsp; · &nbsp; Backend Engineering
+
+REST APIs &nbsp; · &nbsp; Application Development
+
+<br/>
+
+**04 &nbsp; AREAS OF EXPLORATION**
+
+Artificial Intelligence &nbsp; · &nbsp; Machine Learning
+
+Data Engineering &nbsp; · &nbsp; Business Intelligence
+
+<br/>
+
+<div align="center">
+
+*Bridging business requirements and technology through practical software solutions.*
+
+</div>
+
+<br/>
+
+---
+---
+
+## PROFESSIONAL EXPERIENCE
+
+<div align="center">
+
+*Professional experience, practical development, and turning ideas into working solutions.*
+
+</div>
+
+<br/>
+
+### BUSINESS ANALYST INTERN
+
+**Webtezza (Pvt) Ltd.**
+
+`Business Analysis` &nbsp; `Requirements Engineering` &nbsp; `Agile / SDLC`
+
+Completed a six-month internship contributing to business analysis activities and software project documentation.
+
+- Gathered, analysed, and documented business requirements.
+- Prepared BRDs, FRDs, user stories, and process workflows.
+- Collaborated with stakeholders and development teams.
+- Supported requirements validation and User Acceptance Testing (UAT).
+- Worked with project management and documentation tools including Jira, Trello, Figma, and Draw.io.
+
+<br/>
+
+---
+
+### FREELANCE SOFTWARE DEVELOPER
+
+**Web & Desktop Application Development**
+
+`Full-Stack Development` &nbsp; `Desktop Applications` &nbsp; `Database Management`
+
+Working on freelance software development projects, designing and developing practical applications that address real business and operational requirements.
+
+- Developing responsive web applications using modern JavaScript and TypeScript technologies.
+- Building desktop applications using Electron.js.
+- Developing backend functionality, REST APIs, and database-driven solutions.
+- Implementing business functionalities such as inventory management, invoicing, reporting, and operational workflows.
+- Working with clients to understand requirements and translate them into functional software solutions.
+- Managing development workflows, testing, deployment, and ongoing improvements.
+
+**Selected Projects:**
+
+- **TyrePro** – Web-based tyre dealership management and inventory system.
+- **Saththar Feeds POS** – Desktop-based point-of-sale and invoicing application.
+
+<br/>
+
+<div align="center">
+
+`BUSINESS UNDERSTANDING` &nbsp; · &nbsp; `TECHNICAL EXECUTION` &nbsp; · &nbsp; `CONTINUOUS IMPROVEMENT`
+
+</div>
+
+---
 
 ---
 
