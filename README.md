@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=270&text=SACHINDU%20DILSHAN&fontSize=48&fontColor=E2E8F0&fontAlignY=43&desc=SOFTWARE%20ENGINEERING%20%7C%20BUSINESS%20ANALYSIS%20%7C%20ARTIFICIAL%20INTELLIGENCE&descSize=12&descAlignY=60&descColor=67E8F9&color=0:0B1120,35:172554,70:312E81,100:581C87&stroke=818CF8&strokeWidth=1&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=270&text=SACHINDU%20DILSHAN%20ABEYRATHNE&fontSize=48&fontColor=E2E8F0&fontAlignY=43&desc=SOFTWARE%20ENGINEERING%20%7C%20BUSINESS%20ANALYSIS%20%7C%20ARTIFICIAL%20INTELLIGENCE&descSize=12&descAlignY=60&descColor=67E8F9&color=0:0B1120,35:172554,70:312E81,100:581C87&stroke=818CF8&strokeWidth=1&animation=fadeIn"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=750&lines=Computer+Science+Graduate+%7C+First+Class+Honours;Software+Developer+%26+Problem+Solver;Business+Analysis+%26+Digital+Transformation;Exploring+AI%2C+Machine+Learning+%26+Data;Turning+Complex+Problems+Into+Practical+Solutions"/>
 
