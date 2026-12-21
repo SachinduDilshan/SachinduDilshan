@@ -407,9 +407,11 @@ Data engineering, business intelligence, and data-driven solutions.
 
 <br/><br/>
 
+<div align="center">
+
 ### CONTRIBUTION ACTIVITY
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SachinduDilshan&bg_color=0B1120&color=A5B4FC&line=6366F1&point=E2E8F0&area=true&hide_border=true&custom_title=My%20Contribution%20Journey"/>
+<img width="95%" src="https://gitshine.com/graph?username=SachinduDilshan&bg_color=0B1120&color=A5B4FC&line=6366F1&point=E2E8F0&area=true&hide_border=true&custom_title=My%20Contribution%20Journey"/>
 
 </div>
 
