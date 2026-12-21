@@ -103,31 +103,31 @@ Data & Analytics
 
 <br/><br/>
 
-### 01 — PROGRAMMING LANGUAGES
+###  PROGRAMMING LANGUAGES
 
 <img src="https://skillicons.dev/icons?i=python,js,ts,java,cs,cpp&theme=dark&perline=6" />
 
 <br/><br/>
 
-### 02 — FRONTEND & APPLICATION DEVELOPMENT
+###  FRONTEND & APPLICATION DEVELOPMENT
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,electron&theme=dark&perline=6" />
 
 <br/><br/>
 
-### 03 — BACKEND & API DEVELOPMENT
+###  BACKEND & API DEVELOPMENT
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,dotnet&theme=dark&perline=6" />
 
 <br/><br/>
 
-### 04 — DATABASES & CLOUD PLATFORMS
+###  DATABASES & CLOUD PLATFORMS
 
 <img src="https://skillicons.dev/icons?i=firebase,mongodb,mysql,sqlite,vercel&theme=dark&perline=6" />
 
 <br/><br/>
 
-### 05 — ARTIFICIAL INTELLIGENCE & DATA SCIENCE
+###  ARTIFICIAL INTELLIGENCE & DATA SCIENCE
 
 <img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark&perline=6" />
 
@@ -139,13 +139,13 @@ Data & Analytics
 
 <br/><br/>
 
-### 06 — DEVELOPMENT TOOLS & WORKFLOW
+###  DEVELOPMENT TOOLS & WORKFLOW
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,githubactions&theme=dark&perline=6" />
 
 <br/><br/>
 
-### 07 — BUSINESS ANALYSIS & PROJECT MANAGEMENT
+###  BUSINESS ANALYSIS & PROJECT MANAGEMENT
 
 <img src="https://skillicons.dev/icons?i=figma&theme=dark"/>
 
