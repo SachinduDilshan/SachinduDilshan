@@ -30,6 +30,8 @@
 
 ---
 
+---
+
 <div align="center">
 
 # ABOUT ME
@@ -64,7 +66,7 @@ University of Bedfordshire
 
 `First Class Honours`
 
-</td><td width="50%" valign="top">
+</td> <td width="50%" valign="top">
 
 **PROFESSIONAL BACKGROUND**
 
@@ -74,10 +76,7 @@ Freelance Software Development
 
 `Web & Desktop Applications`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</td> </tr> <tr> <td width="50%" valign="top">
 
 **TECHNICAL EXPERTISE**
 
@@ -108,12 +107,6 @@ Digital Transformation
 *Bringing business understanding and technical execution together.*
 
 </div>
-
----
-
-
-
-<br/>
 
 ---
 
