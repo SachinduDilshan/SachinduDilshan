@@ -110,63 +110,95 @@ Digital Transformation
 
 ---
 
-## PROFESSIONAL EXPERIENCE
+---
 
 <div align="center">
 
-*Professional experience, practical development, and turning ideas into working solutions.*
+# PROFESSIONAL EXPERIENCE
+
+*From understanding business requirements to building software solutions.*
 
 </div>
 
 <br/>
 
-### BUSINESS ANALYST INTERN
+### 01 / BUSINESS ANALYST INTERN
 
 **Webtezza (Pvt) Ltd.**
 
-`Business Analysis` &nbsp; `Requirements Engineering` &nbsp; `Agile / SDLC`
+`BUSINESS ANALYSIS` &nbsp; `REQUIREMENTS ENGINEERING` &nbsp; `AGILE`
 
-Completed a six-month internship contributing to business analysis activities and software project documentation.
+Completed a six-month internship working alongside software development teams, contributing to business analysis activities and project documentation.
 
-- Gathered, analysed, and documented business requirements.
-- Prepared BRDs, FRDs, user stories, and process workflows.
-- Collaborated with stakeholders and development teams.
-- Supported requirements validation and User Acceptance Testing (UAT).
-- Worked with project management and documentation tools including Jira, Trello, Figma, and Draw.io.
+**Key Responsibilities**
+
+- Requirements gathering, analysis, and documentation.
+- Preparation of BRDs, FRDs, user stories, and process workflows.
+- Stakeholder communication and development team collaboration.
+- Requirements validation and User Acceptance Testing (UAT).
+- Supporting software project documentation and delivery activities.
+
+**Tools & Technologies**
+
+`Jira` `Trello` `Figma` `Draw.io` `Microsoft Office`
 
 <br/>
 
 ---
 
-### FREELANCE SOFTWARE DEVELOPER
+### 02 / FREELANCE SOFTWARE DEVELOPER
 
-**Web & Desktop Application Development**
+**Independent Software Development**
 
-`Full-Stack Development` &nbsp; `Desktop Applications` &nbsp; `Database Management`
+`WEB DEVELOPMENT` &nbsp; `DESKTOP APPLICATIONS` &nbsp; `FULL-STACK DEVELOPMENT`
 
-Working on freelance software development projects, designing and developing practical applications that address real business and operational requirements.
+Working on freelance software development projects, designing and implementing practical applications based on business and operational requirements.
 
-- Developing responsive web applications using modern JavaScript and TypeScript technologies.
+**Development Focus**
+
+- Designing and developing responsive web applications.
 - Building desktop applications using Electron.js.
-- Developing backend functionality, REST APIs, and database-driven solutions.
-- Implementing business functionalities such as inventory management, invoicing, reporting, and operational workflows.
-- Working with clients to understand requirements and translate them into functional software solutions.
-- Managing development workflows, testing, deployment, and ongoing improvements.
+- Developing backend functionality and REST API integrations.
+- Implementing database-driven business applications.
+- Developing operational systems covering inventory, invoicing, and reporting.
+- Managing development, testing, deployment, and continuous improvements.
 
-**Selected Projects:**
+**Selected Projects**
 
-- **TyrePro** – Web-based tyre dealership management and inventory system.
-- **Saththar Feeds POS** – Desktop-based point-of-sale and invoicing application.
+<table border="0" width="100%">
+<tr>
+<td width="50%" valign="top">
+
+**TYREPRO**
+
+Web-based tyre dealership management system.
+
+`Next.js` `TypeScript` `Firebase`
+
+Inventory management, invoicing, stock transfers, and operational workflows.
+
+</td>
+<td width="50%" valign="top">
+
+**SATHthAR FEEDS POS**
+
+Desktop-based point-of-sale application.
+
+`Electron.js` `JavaScript` `SQLite`
+
+Offline invoicing and desktop business operations.
+
+</td>
+</tr>
+</table>
 
 <br/>
 
 <div align="center">
 
-`BUSINESS UNDERSTANDING` &nbsp; · &nbsp; `TECHNICAL EXECUTION` &nbsp; · &nbsp; `CONTINUOUS IMPROVEMENT`
+**UNDERSTAND THE PROBLEM. DESIGN THE SOLUTION. BUILD THE PRODUCT.**
 
 </div>
-
----
 
 ---
 
