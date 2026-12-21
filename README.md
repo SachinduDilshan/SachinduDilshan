@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=A5B4FC&center=true&vCenter=true&width=700&lines=Computer+Science+Graduate+%7C+First+Class+Honours;Software+Developer+%26+Problem+Solver;Business+Analysis+%26+Digital+Transformation;Exploring+AI%2C+Machine+Learning+%26+Data;Turning+Complex+Problems+Into+Practical+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=A5B4FC&center=true&vCenter=true&width=700&lines=Computer+Science+Graduate+%7C+First+Class+Honours;Software+Developer+%26+Problem+Solver;Business+Analysis+%26+Digital+Transformation;Exploring+AI%2C+Machine+Learning+%26+Data;Turning+Complex+Problems+Into+Practical+Solutions"/>
 
 <br/><br/>
 
@@ -20,15 +20,15 @@
 
 <br/><br/>
 
+<img src="https://komarev.com/ghpvc/?username=SachinduDilshan&label=PROFILE%20VIEWS&color=6366F1&style=flat-square"/>
+
+<br/><br/>
+
 `BUILD` &nbsp; `INNOVATE` &nbsp; `LEARN` &nbsp; `EVOLVE`
 
 </div>
 
 <br/>
-
----
-
----
 
 ---
 
@@ -46,9 +46,9 @@ My background combines software engineering, business analysis, and emerging tec
 
 <br/>
 
-<img src="[https://img.shields.io/badge/EDUCATION-First%20Class%20Honours-6366F1?style=for-the-badge](https://img.shields.io/badge/EDUCATION-First%20Class%20Honours-6366F1?style=for-the-badge)"/>
-<img src="[https://img.shields.io/badge/EXPERIENCE-Business%20Analysis-312E81?style=for-the-badge](https://img.shields.io/badge/EXPERIENCE-Business%20Analysis-312E81?style=for-the-badge)"/>
-<img src="[https://img.shields.io/badge/DEVELOPMENT-Web%20%26%20Desktop-1D4ED8?style=for-the-badge](https://img.shields.io/badge/DEVELOPMENT-Web%20%26%20Desktop-1D4ED8?style=for-the-badge)"/>
+<img src="https://img.shields.io/badge/EDUCATION-First%20Class%20Honours-6366F1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/EXPERIENCE-Business%20Analysis-312E81?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DEVELOPMENT-Web%20%26%20Desktop-1D4ED8?style=for-the-badge"/>
 
 </div>
 
@@ -66,7 +66,8 @@ University of Bedfordshire
 
 `First Class Honours`
 
-</td> <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 **PROFESSIONAL BACKGROUND**
 
@@ -76,7 +77,10 @@ Freelance Software Development
 
 `Web & Desktop Applications`
 
-</td> </tr> <tr> <td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 **TECHNICAL EXPERTISE**
 
@@ -86,7 +90,8 @@ Backend & API Development
 
 Database-driven Applications
 
-</td> <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 **AREAS OF INTEREST**
 
@@ -108,7 +113,7 @@ Digital Transformation
 
 </div>
 
----
+<br/>
 
 ---
 
@@ -200,6 +205,8 @@ Offline invoicing and desktop business operations.
 
 </div>
 
+<br/>
+
 ---
 
 ## TECHNOLOGY ECOSYSTEM
@@ -210,33 +217,33 @@ Offline invoicing and desktop business operations.
 
 <br/><br/>
 
-###  PROGRAMMING LANGUAGES
+### 01 — PROGRAMMING LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,cs,cpp&theme=dark&perline=6" />
-
-<br/><br/>
-
-###  FRONTEND & APPLICATION DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,electron&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,cs,cpp&theme=dark&perline=6"/>
 
 <br/><br/>
 
-###  BACKEND & API DEVELOPMENT
+### 02 — FRONTEND & APPLICATION DEVELOPMENT
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,dotnet&theme=dark&perline=6" />
-
-<br/><br/>
-
-###  DATABASES & CLOUD PLATFORMS
-
-<img src="https://skillicons.dev/icons?i=firebase,mongodb,mysql,sqlite,vercel&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,electron&theme=dark&perline=6"/>
 
 <br/><br/>
 
-###  ARTIFICIAL INTELLIGENCE & DATA SCIENCE
+### 03 — BACKEND & API DEVELOPMENT
 
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,dotnet&theme=dark&perline=6"/>
+
+<br/><br/>
+
+### 04 — DATABASES & CLOUD PLATFORMS
+
+<img src="https://skillicons.dev/icons?i=firebase,mongodb,mysql,sqlite,vercel&theme=dark&perline=6"/>
+
+<br/><br/>
+
+### 05 — ARTIFICIAL INTELLIGENCE & DATA SCIENCE
+
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark&perline=6"/>
 
 <br/><br/>
 
@@ -246,13 +253,13 @@ Offline invoicing and desktop business operations.
 
 <br/><br/>
 
-###  DEVELOPMENT TOOLS & WORKFLOW
+### 06 — DEVELOPMENT TOOLS & WORKFLOW
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,githubactions&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,githubactions&theme=dark&perline=6"/>
 
 <br/><br/>
 
-###  BUSINESS ANALYSIS & PROJECT MANAGEMENT
+### 07 — BUSINESS ANALYSIS & PROJECT MANAGEMENT
 
 <img src="https://skillicons.dev/icons?i=figma&theme=dark"/>
 
@@ -267,21 +274,20 @@ Offline invoicing and desktop business operations.
 <br/>
 
 ---
----
 
 ## BUSINESS ANALYSIS & PROJECT MANAGEMENT
 
-\<div align="center">
+<div align="center">
 
 *Bridging business needs, technical requirements, and software delivery.*
 
-\</div>
+</div>
 
-\<br/>
+<br/>
 
-\<table border="0" width="100%" cellpadding="12">
-\<tr>
-\<td width="50%" valign="top">
+<table border="0" width="100%" cellpadding="12">
+<tr>
+<td width="50%" valign="top">
 
 ### REQUIREMENTS ENGINEERING
 
@@ -293,8 +299,8 @@ Gathering, analysing, and translating business needs into actionable requirement
 - Acceptance Criteria
 - Functional Specifications
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### PROJECT MANAGEMENT
 
@@ -306,7 +312,10 @@ Supporting structured project delivery and cross-functional collaboration.
 - Project Tracking
 - Task Management
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### QUALITY & VALIDATION
 
@@ -318,7 +327,8 @@ Ensuring solutions meet documented requirements and business expectations.
 - Functional Verification
 - QA Collaboration
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### DESIGN & MODELLING
 
@@ -330,11 +340,9 @@ Visualising requirements, interfaces, and business processes.
 - Business Process Modelling
 - Workflow Design
 
-\</td> \</tr> \</table>
-
----
-
-
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -342,36 +350,44 @@ Visualising requirements, interfaces, and business processes.
 
 ## SELECTED AREAS OF INTEREST
 
-<table>
+<div align="center">
+
+*Technology, innovation, and continuous exploration.*
+
+<br/>
+
+</div>
+
+<table border="0" width="100%" cellpadding="14">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
 ### SOFTWARE ENGINEERING
 
-Building reliable applications through modern development practices, scalable architectures, and clean code.
+Modern web development, backend architecture, REST APIs, and scalable applications.
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
 ### ARTIFICIAL INTELLIGENCE
 
-Exploring machine learning, deep learning, NLP, and AI-powered applications.
+Machine learning, deep learning, NLP, and intelligent applications.
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
 ### BUSINESS & TECHNOLOGY
 
-Transforming business requirements into practical software solutions through business analysis and digital transformation.
+Business analysis, process optimisation, and digital transformation.
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-### DATA & INTELLIGENCE
+### DATA & ANALYTICS
 
-Exploring data engineering, business intelligence, analytics, and data-driven decision-making.
+Data engineering, business intelligence, and data-driven solutions.
 
 </td>
 </tr>
@@ -395,11 +411,9 @@ Exploring data engineering, business intelligence, analytics, and data-driven de
 
 <br/><br/>
 
-<div align="center">
-
 ### CONTRIBUTION ACTIVITY
 
-<img width="95%" src="https://gitshine.com/graph?username=SachinduDilshan&bg_color=0B1120&color=A5B4FC&line=6366F1&point=E2E8F0&area=true&hide_border=true&custom_title=My%20Contribution%20Journey"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SachinduDilshan&bg_color=0B1120&color=A5B4FC&line=6366F1&point=E2E8F0&area=true&hide_border=true&custom_title=My%20Contribution%20Journey"/>
 
 </div>
 
