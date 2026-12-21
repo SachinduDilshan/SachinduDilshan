@@ -20,9 +20,6 @@
 <a href="https://instagram.com/dilshan_abeyrathne">
 <img src="https://img.shields.io/badge/Instagram-Follow%20Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
-
-<br/><br/>
-
 <br/><br/>
 
 `< BUILD />` &nbsp; `INNOVATE` &nbsp; `LEARN` &nbsp; `EVOLVE`
