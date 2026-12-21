@@ -20,7 +20,7 @@
 </a>
 <br/><br/>
 
-`< BUILD>` &nbsp; `INNOVATE` &nbsp; `LEARN` &nbsp; `EVOLVE`
+`BUILD` &nbsp; `INNOVATE` &nbsp; `LEARN` &nbsp; `EVOLVE`
 
 </div>
 
