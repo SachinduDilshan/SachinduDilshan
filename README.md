@@ -17,11 +17,6 @@
 <a href="mailto:sachindud498@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact%20Me-4338CA?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=SachinduDilshan&label=PROFILE%20VIEWS&color=6366F1&style=flat-square"/>
-
 <br/><br/>
 
 `BUILD` &nbsp; `INNOVATE` &nbsp; `LEARN` &nbsp; `EVOLVE`
@@ -445,7 +440,8 @@ Whether it's software engineering, artificial intelligence, business transformat
 <a href="https://instagram.com/dilshan_abeyrathne">INSTAGRAM</a>
 
 <br/><br/>
-
+<img src="https://komarev.com/ghpvc/?username=SachinduDilshan&label=PROFILE%20VIEWS&color=6366F1&style=flat-square"/>
+<br/><br/>
 ---
 
 ### "Build with purpose. Learn continuously. Improve every day."
