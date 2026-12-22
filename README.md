@@ -6,9 +6,6 @@
 
 <br/><br/>
 
-<a href="https://github.com/SachinduDilshan">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
 <a href="https://linkedin.com/in/sachindu-dilshan-abeyrathne">
 <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
