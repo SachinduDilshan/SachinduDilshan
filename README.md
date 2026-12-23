@@ -511,7 +511,7 @@ Data engineering, business intelligence, and data-driven solutions.
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SachinduDilshan&show_icons=true&hide_border=true&bg_color=0B1120&title_color=A78BFA&icon_color=22D3EE&text_color=CBD5E1&ring_color=818CF8&include_all_commits=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SachinduDilshan&show_icons=true&hide_border=true&bg_color=0B1120&title_color=A78BFA&icon_color=22D3EE&text_color=CBD5E1&ring_color=818CF8"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SachinduDilshan&layout=compact&hide_border=true&bg_color=0B1120&title_color=A78BFA&text_color=CBD5E1&langs_count=8"/>
 
