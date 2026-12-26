@@ -17,6 +17,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: 3d-settings.json
+      - run: |
+          sed -i 's/#3178c6/#b6ff3b/gI; s/#f1e05a/#628f20/gI' profile-3d-contrib/profile-core.svg
       - run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
