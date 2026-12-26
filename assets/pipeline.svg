@@ -1,13 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" font-family="Consolas, Menlo, monospace">
-  <rect width="1200" height="160" rx="18" fill="#050704"/>
-  <path d="M120 65H1080" stroke="#33461f" stroke-width="3" stroke-dasharray="8 8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" font-family="Consolas, Menlo, monospace">
+  <rect width="1200" height="220" rx="18" fill="#050704"/>
+  <path d="M90 65H1110" stroke="#33461f" stroke-width="3" stroke-dasharray="8 8"/>
+  <path d="M1110 145V170Q1110 185 1095 185H105Q90 185 90 170V150" fill="none" stroke="#7f9a64" stroke-width="2" stroke-dasharray="6 6">
+    <animate attributeName="stroke-dashoffset" values="0;-48" dur="2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M82 160L90 145L98 160Z" fill="#7f9a64"/>
   <circle r="10" cy="65" fill="#f4ffe8">
-    <animate attributeName="cx" values="120;1080" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="90;1110" dur="6s" repeatCount="indefinite"/>
   </circle>
   <g fill="#050704" stroke="#b6ff3b" stroke-width="3">
-    <circle cx="120" cy="65" r="24"/><circle cx="360" cy="65" r="24"/><circle cx="600" cy="65" r="24"/><circle cx="840" cy="65" r="24"/><circle cx="1080" cy="65" r="24"/>
+    <circle cx="90" cy="65" r="24"/><circle cx="260" cy="65" r="24"/><circle cx="430" cy="65" r="24"/><circle cx="600" cy="65" r="24"/><circle cx="770" cy="65" r="24"/><circle cx="940" cy="65" r="24"/><circle cx="1110" cy="65" r="24"/>
   </g>
   <g fill="#b6ff3b" font-size="20" text-anchor="middle">
-    <text x="120" y="130">DISCOVER</text><text x="360" y="130">ANALYSE</text><text x="600" y="130">DESIGN</text><text x="840" y="130">BUILD</text><text x="1080" y="130">VALIDATE</text>
+    <text x="90" y="130">PLAN</text><text x="260" y="130">ANALYSE</text><text x="430" y="130">DESIGN</text><text x="600" y="130">DEVELOP</text><text x="770" y="130">TEST</text><text x="940" y="130">DEPLOY</text><text x="1110" y="130">MAINTAIN</text>
   </g>
+  <text x="600" y="210" fill="#7f9a64" font-size="14" text-anchor="middle">CONTINUOUS IMPROVEMENT</text>
 </svg>
