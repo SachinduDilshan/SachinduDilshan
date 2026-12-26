@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" font-family="Consolas, Menlo, monospace">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1a2410"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#b6ff3b" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#b6ff3b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="460" rx="18" fill="#050704"/>
+  <rect width="1200" height="460" rx="18" fill="url(#g)"/>
+  <path d="M24 70V24H70M1130 24H1176V70M24 390V436H70M1130 436H1176V390" fill="none" stroke="#b6ff3b" stroke-width="3"/>
+
+  <text x="70" y="100" fill="#b6ff3b" font-size="18" letter-spacing="5">// SYSTEM ONLINE
+    <animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/>
+  </text>
+  <text x="66" y="200" fill="#f4ffe8" font-size="88" font-weight="bold">SACHINDU</text>
+  <text x="66" y="290" fill="none" stroke="#b6ff3b" stroke-width="2" font-size="88" font-weight="bold">DILSHAN</text>
+  <text x="70" y="345" fill="#f4ffe8" font-size="22">I turn business problems into working software.</text>
+  <text x="70" y="390" fill="#7f9a64" font-size="17">BUSINESS ANALYSIS  /  FULL-STACK  /  AI + DATA</text>
+
+  <g transform="translate(940 230)">
+    <circle r="170" fill="url(#glow)">
+      <animate attributeName="r" values="140;185;140" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <g fill="none" stroke="#b6ff3b">
+      <circle r="165" stroke-dasharray="3 12">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="125" stroke-width="6" stroke-dasharray="190 70">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="88" stroke-width="2" stroke-dasharray="60 30">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <circle r="55" fill="#b6ff3b"/>
+    <text y="13" text-anchor="middle" font-size="38" font-weight="bold" fill="#050704">SD</text>
+    <circle cy="-165" r="8" fill="#f4ffe8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
