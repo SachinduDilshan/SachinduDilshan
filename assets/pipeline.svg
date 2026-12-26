@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" font-family="Consolas, Menlo, monospace">
+  <rect width="1200" height="160" rx="18" fill="#050704"/>
+  <path d="M120 65H1080" stroke="#33461f" stroke-width="3" stroke-dasharray="8 8"/>
+  <circle r="10" cy="65" fill="#f4ffe8">
+    <animate attributeName="cx" values="120;1080" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <g fill="#050704" stroke="#b6ff3b" stroke-width="3">
+    <circle cx="120" cy="65" r="24"/><circle cx="360" cy="65" r="24"/><circle cx="600" cy="65" r="24"/><circle cx="840" cy="65" r="24"/><circle cx="1080" cy="65" r="24"/>
+  </g>
+  <g fill="#b6ff3b" font-size="20" text-anchor="middle">
+    <text x="120" y="130">DISCOVER</text><text x="360" y="130">ANALYSE</text><text x="600" y="130">DESIGN</text><text x="840" y="130">BUILD</text><text x="1080" y="130">VALIDATE</text>
+  </g>
+</svg>
