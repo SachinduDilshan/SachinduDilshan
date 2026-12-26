@@ -44,6 +44,6 @@ Web and desktop apps, REST APIs, inventory, invoicing and reporting.
 
 <img width="80%" src="https://streak-stats.demolab.com?user=SachinduDilshan&hide_border=true&background=050704&ring=B6FF3B&fire=B6FF3B&currStreakLabel=B6FF3B&sideLabels=A9BF92&dates=7F9A64&currStreakNum=F4FFE8&sideNums=F4FFE8"/>
 
-<img width="100%" src="assets/terminal.svg" alt="Terminal introducing Sachindu Dilshan"/>
+<img width="100%" src="profile-3d-contrib/profile-night-green.svg" alt="3D graph of my GitHub contributions"/>
 
 </div>
