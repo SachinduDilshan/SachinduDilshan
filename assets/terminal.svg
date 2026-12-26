@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" font-family="Consolas, Menlo, monospace" font-size="21">
+  <rect x="1" y="1" width="1198" height="378" rx="18" fill="#050704" stroke="#b6ff3b" stroke-width="2"/>
+  <path d="M1 52H1199" stroke="#33461f" stroke-width="2"/>
+  <circle cx="30" cy="27" r="7" fill="#ff5f56"/><circle cx="56" cy="27" r="7" fill="#ffbd2e"/><circle cx="82" cy="27" r="7" fill="#27c93f"/>
+  <text x="600" y="33" fill="#7f9a64" text-anchor="middle" font-size="16">dilshan@core: ~</text>
+
+  <g fill="#b6ff3b">
+    <text x="40" y="100">$ whoami<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.05;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+    <text x="40" y="180">$ cat focus.txt<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.25;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+    <text x="40" y="260">$ ./next_mission.sh<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.5;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+  </g>
+  <g fill="#f4ffe8">
+    <text x="40" y="135">Sachindu Dilshan · Computer Science, First Class Honours<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.13;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+    <text x="40" y="215">Business analysis · Full-stack development · AI and data<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.35;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+    <text x="40" y="295">Open to connecting. Let's build something meaningful.<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.62;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text>
+  </g>
+  <rect x="40" y="325" width="13" height="24" fill="#b6ff3b">
+    <animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
