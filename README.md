@@ -14,7 +14,7 @@ Computer Science graduate with **First Class Honours** (University of Bedfordshi
 
 ## ⌁ How I work
 
-<img width="100%" src="assets/pipeline.svg" alt="Discover, analyse, design, build, validate"/>
+<img width="100%" src="assets/pipeline.svg" alt="SDLC: plan, analyse, design, develop, test, deploy, maintain"/>
 
 ## ⌁ What I've built
 
@@ -22,17 +22,17 @@ Computer Science graduate with **First Class Honours** (University of Bedfordshi
 
 ## ⌁ Where I've worked
 
-**Business Analyst Intern, Webtezza (Pvt) Ltd** (6 months)
+**Business Analyst Intern, Webtezza (Pvt) Ltd** (6 months)<br/>
 Requirements, BRDs, FRDs, user stories, process workflows and UAT.
 
-**Freelance Software Developer**
+**Freelance Software Developer**<br/>
 Web and desktop apps, REST APIs, inventory, invoicing and reporting.
 
 ## ⌁ Toolkit
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,cs,cpp,react,nextjs,tailwind,electron,nodejs,express,fastapi,dotnet,firebase,mongodb,mysql,sqlite,tensorflow,sklearn,git,github,vscode,figma&theme=dark&perline=12"/>
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,cs,cpp,react,nextjs,tailwind,electron,nodejs,express,fastapi,dotnet,firebase,mongodb,mysql,sqlite,tensorflow,sklearn,git,github,vscode,figma&theme=dark&perline=12" alt="Programming languages, frameworks, databases and tools"/>
 
 **Analysis and delivery:** Jira · Trello · Draw.io · Power BI · Agile/Scrum
 
@@ -43,7 +43,5 @@ Web and desktop apps, REST APIs, inventory, invoicing and reporting.
 <div align="center">
 
 <img width="100%" src="profile-3d-contrib/profile-core.svg" alt="3D graph of my GitHub contributions"/>
-
-<img width="100%" src="profile-3d-contrib/profile-night-green.svg" alt="3D graph of my GitHub contributions"/>
 
 </div>
