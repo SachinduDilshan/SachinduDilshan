@@ -160,12 +160,12 @@ UI/UX prototyping, wireframes, process flows, business process modelling and wor
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SachinduDilshan&show_icons=true&hide_border=true&bg_color=020617&title_color=22D3EE&icon_color=A78BFA&text_color=CBD5E1&ring_color=22D3EE"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SachinduDilshan&layout=compact&hide_border=true&bg_color=020617&title_color=22D3EE&text_color=CBD5E1&langs_count=8"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=SachinduDilshan&show_icons=true&hide_border=true&bg_color=020617&title_color=22D3EE&icon_color=A78BFA&text_color=CBD5E1&ring_color=22D3EE"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SachinduDilshan&layout=compact&hide_border=true&bg_color=020617&title_color=22D3EE&text_color=CBD5E1&langs_count=8"/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=SachinduDilshan&hide_border=true&background=020617&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B&currStreakNum=E2E8F0&sideNums=E2E8F0"/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SachinduDilshan&bg_color=020617&color=22D3EE&line=A78BFA&point=E2E8F0&area=true&hide_border=true"/>
+<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SachinduDilshan&bg_color=020617&color=22D3EE&line=A78BFA&point=E2E8F0&area=true&hide_border=true"/>
 
 <img width="95%" src="https://raw.githubusercontent.com/SachinduDilshan/SachinduDilshan/output/snake.svg"/>
 
