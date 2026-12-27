@@ -8,19 +8,19 @@
 ![Profile Visits](https://komarev.com/ghpvc/?username=SachinduDilshan&label=VISITS&color=3d5c16&style=for-the-badge)
 </div>
 
-## ⌁ Who I am
+<img width="100%" src="assets/h1.svg" alt="Who I am"/>
 
 Computer Science graduate with **First Class Honours** (University of Bedfordshire, via SLIIT City University). I speak both business and code.
 
-## ⌁ How I work
+<img width="100%" src="assets/h2.svg" alt="How I work"/>
 
 <img width="100%" src="assets/pipeline.svg" alt="SDLC: plan, analyse, design, develop, test, deploy, maintain"/>
 
-## ⌁ What I've built Recently
+<img width="100%" src="assets/h3.svg" alt="Recent builds"/>
 
 <img width="100%" src="assets/systems.svg" alt="TyrePro web system and Saththar Feeds desktop POS"/>
 
-## ⌁ Where I've worked
+<img width="100%" src="assets/h4.svg" alt="Where I've worked"/>
 
 **Business Analyst Intern, Webtezza (Pvt) Ltd** (6 months)<br/>
 Requirements, BRDs, FRDs, user stories, process workflows and UAT.
@@ -28,7 +28,7 @@ Requirements, BRDs, FRDs, user stories, process workflows and UAT.
 **Freelance Software Developer**<br/>
 Web and desktop apps, REST APIs, inventory, invoicing and reporting.
 
-## ⌁ Toolkit
+<img width="100%" src="assets/h5.svg" alt="Toolkit"/>
 
 <div align="center">
 
@@ -38,7 +38,7 @@ Web and desktop apps, REST APIs, inventory, invoicing and reporting.
 
 </div>
 
-## ⌁ Activity
+<img width="100%" src="assets/h6.svg" alt="Activity"/>
 
 <div align="center">
 
