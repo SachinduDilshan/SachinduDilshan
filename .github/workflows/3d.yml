@@ -18,9 +18,24 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: 3d-settings.json
-      - run: |
+      - name: Recolour donut chart
+        run: |
           sed -i 's/#3178c6/#b6ff3b/gI; s/#f1e05a/#628f20/gI' profile-3d-contrib/profile-core.svg
-      - run: |
+      - name: Add streak card
+        run: |
+          curl -fsSL --retry 3 "https://streak-stats.demolab.com?user=${{ github.repository_owner }}&hide_border=true&background=050704&ring=B6FF3B&fire=B6FF3B&currStreakLabel=B6FF3B&sideLabels=A9BF92&dates=7F9A64&currStreakNum=F4FFE8&sideNums=F4FFE8" -o streak.svg
+          python3 - <<'EOF'
+          import base64
+          path = "profile-3d-contrib/profile-core.svg"
+          svg = open(path, encoding="utf-8").read()
+          data = base64.b64encode(open("streak.svg", "rb").read()).decode()
+          card = f'<image x="260" y="10" width="480" height="189" href="data:image/svg+xml;base64,{data}"/>'
+          end = svg.rindex("</svg>")
+          open(path, "w", encoding="utf-8").write(svg[:end] + card + svg[end:])
+          EOF
+          rm streak.svg
+      - name: Commit
+        run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add -A
