@@ -5,7 +5,7 @@
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-050704?style=for-the-badge&logo=linkedin&logoColor=B6FF3B)](https://linkedin.com/in/sachindu-dilshan-abeyrathne)
 [![Email](https://img.shields.io/badge/EMAIL-050704?style=for-the-badge&logo=gmail&logoColor=B6FF3B)](mailto:sachindud498@gmail.com)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-050704?style=for-the-badge&logo=instagram&logoColor=B6FF3B)](https://instagram.com/dilshan_abeyrathne)
-![Visits](https://komarev.com/ghpvc/?username=SachinduDilshan&label=PROFILE+VISITS&color=b6ff3b&labelColor=050704&style=for-the-badge)
+![Visits](https://komarev.com/ghpvc/?username=SachinduDilshan&label=PROFILE+VISITS&color=3d5c16&style=for-the-badge)
 
 </div>
 
