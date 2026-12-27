@@ -5,8 +5,6 @@
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-050704?style=for-the-badge&logo=linkedin&logoColor=B6FF3B)](https://linkedin.com/in/sachindu-dilshan-abeyrathne)
 [![Email](https://img.shields.io/badge/EMAIL-050704?style=for-the-badge&logo=gmail&logoColor=B6FF3B)](mailto:sachindud498@gmail.com)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-050704?style=for-the-badge&logo=instagram&logoColor=B6FF3B)](https://instagram.com/dilshan_abeyrathne)
-![Visits](https://komarev.com/ghpvc/?username=SachinduDilshan&label=PROFILE+VISITS&color=3d5c16&style=for-the-badge)
-
 </div>
 
 ## ⌁ Who I am
@@ -36,7 +34,7 @@ Web and desktop apps, REST APIs, inventory, invoicing and reporting.
 <img src="https://skillicons.dev/icons?i=python,js,ts,java,cs,cpp,react,nextjs,tailwind,electron,nodejs,express,fastapi,dotnet,firebase,mongodb,mysql,sqlite,tensorflow,sklearn,git,github,vscode,figma&theme=dark&perline=12" alt="Programming languages, frameworks, databases and tools"/>
 
 **Analysis and delivery:** Jira · Trello · Draw.io · Power BI · Agile/Scrum
-
+![Profile Visits](https://komarev.com/ghpvc/?username=SachinduDilshan&label=PROFILE+VISITS&color=3d5c16&style=for-the-badge)
 </div>
 
 ## ⌁ Activity
