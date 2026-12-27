@@ -11,6 +11,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - uses: yoshi389111/github-profile-3d-contrib@latest
@@ -23,7 +24,7 @@ jobs:
           sed -i 's/#3178c6/#b6ff3b/gI; s/#f1e05a/#628f20/gI' profile-3d-contrib/profile-core.svg
       - name: Add streak card
         run: |
-          curl -fsSL --retry 3 "https://streak-stats.demolab.com?user=${{ github.repository_owner }}&hide_border=true&background=050704&ring=B6FF3B&fire=B6FF3B&currStreakLabel=B6FF3B&sideLabels=A9BF92&dates=7F9A64&currStreakNum=F4FFE8&sideNums=F4FFE8" -o streak.svg
+          curl -fsSL --max-time 30 --retry 2 "https://streak-stats.demolab.com?user=${{ github.repository_owner }}&hide_border=true&background=050704&ring=B6FF3B&fire=B6FF3B&currStreakLabel=B6FF3B&sideLabels=A9BF92&dates=7F9A64&currStreakNum=F4FFE8&sideNums=F4FFE8" -o streak.svg
           python3 - <<'EOF'
           import base64
           path = "profile-3d-contrib/profile-core.svg"
