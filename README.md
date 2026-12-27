@@ -5,6 +5,7 @@
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-050704?style=for-the-badge&logo=linkedin&logoColor=B6FF3B)](https://linkedin.com/in/sachindu-dilshan-abeyrathne)
 [![Email](https://img.shields.io/badge/EMAIL-050704?style=for-the-badge&logo=gmail&logoColor=B6FF3B)](mailto:sachindud498@gmail.com)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-050704?style=for-the-badge&logo=instagram&logoColor=B6FF3B)](https://instagram.com/dilshan_abeyrathne)
+![Profile Visits](https://komarev.com/ghpvc/?username=SachinduDilshan&label=VISITS&color=3d5c16&style=for-the-badge)
 </div>
 
 ## ⌁ Who I am
@@ -42,5 +43,5 @@ Web and desktop apps, REST APIs, inventory, invoicing and reporting.
 <div align="center">
 
 <img width="100%" src="profile-3d-contrib/profile-core.svg" alt="3D graph of my GitHub contributions"/>
-![Profile Visits](https://komarev.com/ghpvc/?username=SachinduDilshan&label=PROFILE+VISITS&color=3d5c16&style=for-the-badge)
+
 </div>
