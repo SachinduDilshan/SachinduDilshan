@@ -34,7 +34,7 @@ Web and desktop apps, REST APIs, inventory, invoicing and reporting.
 <img src="https://skillicons.dev/icons?i=python,js,ts,java,cs,cpp,react,nextjs,tailwind,electron,nodejs,express,fastapi,dotnet,firebase,mongodb,mysql,sqlite,tensorflow,sklearn,git,github,vscode,figma&theme=dark&perline=12" alt="Programming languages, frameworks, databases and tools"/>
 
 **Analysis and delivery:** Jira · Trello · Draw.io · Power BI · Agile/Scrum
-![Profile Visits](https://komarev.com/ghpvc/?username=SachinduDilshan&label=PROFILE+VISITS&color=3d5c16&style=for-the-badge)
+
 </div>
 
 ## ⌁ Activity
@@ -42,5 +42,5 @@ Web and desktop apps, REST APIs, inventory, invoicing and reporting.
 <div align="center">
 
 <img width="100%" src="profile-3d-contrib/profile-core.svg" alt="3D graph of my GitHub contributions"/>
-
+![Profile Visits](https://komarev.com/ghpvc/?username=SachinduDilshan&label=PROFILE+VISITS&color=3d5c16&style=for-the-badge)
 </div>
