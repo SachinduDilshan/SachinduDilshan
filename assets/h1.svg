@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" font-family="Consolas, Menlo, monospace" font-weight="bold">
+  <path d="M0 0H1176L1200 24V72H0Z" fill="#050704"/>
+  <path d="M0 0H92L112 36L92 72H0Z" fill="#b6ff3b"/>
+  <text x="48" y="47" text-anchor="middle" font-size="30" fill="#050704">01</text>
+  <text x="140" y="46" font-size="28" letter-spacing="7" fill="#f4ffe8">WHO I AM</text>
+  <path d="M140 66H1180" stroke="#33461f" stroke-width="2"/>
+  <rect x="140" y="64" width="120" height="4" fill="#b6ff3b"><animate attributeName="x" values="140;1060;140" dur="6s" repeatCount="indefinite"/></rect>
+</svg>
