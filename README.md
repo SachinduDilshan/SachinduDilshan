@@ -2,7 +2,7 @@
 
 <img width="100%" src="assets/hero.svg" alt="Sachindu Dilshan: business analysis, full-stack, AI and data"/>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-050704?style=for-the-badge&logo=linkedin&logoColor=B6FF3B)](https://linkedin.com/in/sachindu-dilshan-abeyrathne)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-050704?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I2RkYzQiI%2BPHBhdGggZD0iTTMgOWg0djEySDN6TTUgM2EyIDIgMCAxIDEgMCA0YTIgMiAwIDEgMSAwLTR6TTEwIDloNHYyYzEuNS0zIDctMyA3IDJ2OGgtNHYtN2MwLTItMy0yLTMgMHY3aC00eiIvPjwvc3ZnPg%3D%3D)](https://linkedin.com/in/sachindu-dilshan-abeyrathne)
 [![Email](https://img.shields.io/badge/EMAIL-050704?style=for-the-badge&logo=gmail&logoColor=B6FF3B)](mailto:sachindud498@gmail.com)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-050704?style=for-the-badge&logo=instagram&logoColor=B6FF3B)](https://instagram.com/dilshan_abeyrathne)
 ![Profile Visits](https://komarev.com/ghpvc/?username=SachinduDilshan&label=VISITS&color=3d5c16&style=for-the-badge)
